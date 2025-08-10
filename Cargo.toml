@@ -1,0 +1,15 @@
+[package]
+name = "ic-rng"
+version = "0.1.0"
+edition = "2021"
+description = "A simple random number generator for Internet Computer canisters"
+license = "MIT"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+ic-cdk = "0.16"
+ic-cdk-timers = "0.10"
+rand = "0.8.5"
+getrandom = { version = "0.2.15", features = ["custom"] }
